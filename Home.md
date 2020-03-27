@@ -1,9 +1,15 @@
 ## 개발환경 세팅
 
-> 맥Os
+> Os 프로그램 설치
 
 * jdk download
 * eclipse download
+
+
+
+
+
+
 
 
 
