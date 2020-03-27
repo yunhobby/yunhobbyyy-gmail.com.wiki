@@ -11,7 +11,7 @@
 * java project - 'src' java class 
 
 
->Github 저장소 생성, eclipse 와 GitHub 연결
+>Github 저장소 생성, eclipse 프로젝트와 GitHub 저장소 연결
 
 * 오른쪽 버튼 - 'Team' - share project
 * 오른쪽 버튼 - 'Team' - add to index
