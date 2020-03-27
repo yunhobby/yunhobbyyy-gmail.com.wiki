@@ -15,7 +15,7 @@
 
 * 오른쪽 버튼 - 'Team' - share project
 * 오른쪽 버튼 - 'Team' - add to index
-* 오른쪽 버튼 - 'Team' - commit - 작성 코드 저장 후 commit message 입력 - commit
+* 오른쪽 버튼 - 'Team' - commit - 작성 코드 저장 후 commit message에 내용 입력 - commit
 * 오른쪽 버튼 - 'Team' - push branch master - 연결 할 github 주소 입력
 
 
