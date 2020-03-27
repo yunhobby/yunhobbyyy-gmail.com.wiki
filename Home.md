@@ -1,4 +1,4 @@
-## 개발환경 세팅
+## 개발환경 구축
 
 > 맥 운영체제 Os 프로그램 설치
 
@@ -6,7 +6,7 @@
 * eclipse download
 
 
-> eclipse 개발환경 세팅
+> eclipse 프로젝트 만들기
 
 * java project - 'src' java class 
 
