@@ -1,6 +1,6 @@
 ## 개발환경 세팅
 
-> Os 프로그램 설치
+> 맥 운영체제 Os 프로그램 설치
 
 * jdk download
 * eclipse download
@@ -11,7 +11,7 @@
 * java project - 'src' java class 
 
 
->Github 가입, eclipse 와 GitHub 연결
+>Github 저장소 생성, eclipse 와 GitHub 연결
 
 * 오른쪽 버튼 - 'Team' - share project
 * 오른쪽 버튼 - 'Team' - add to index
